@@ -1,0 +1,28 @@
+# === Configuración del Sistema Operativo ===
+# Ignorar archivos temporales de Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Ignorar archivos temporales de macOS (por si trabajas en equipo en el futuro)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === Configuración de Editores de Código / IDEs ===
+# Si usas VS Code
+.vscode/
+*.code-workspace
+
+# Si usas IntelliJ IDEA o productos de JetBrains
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# === Recursos de Diseño e Historiales (Opcional) ===
+# Archivos de respaldo o notas que dejes en la carpeta mientras diseñas
+*.bak
+*.log
+*.tmp
+node_modules/
