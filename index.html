@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/assets/img/pixel-logo.ico">
     <title>Reparaciones ZM</title>
 </head>
 <body>
@@ -28,12 +29,72 @@
 
         <section id="servicios">
             <h2>Ofrecemos</h2>
+
+            <div>
+                <div>Icono</div>
+                <h3>Mantenimiento</h3>
+                <p>Hacemos reparación preventiva</p>
+            </div>
+
+            <div>
+                <div>Icono</div>
+                <h3>Mantenimiento</h3>
+                <p>Hacemos reparación preventiva</p>
+            </div>
+
+            <div>
+                <div>Icono</div>
+                <h3>Garantia</h3>
+                <p>Hacemos reparación preventiva</p>
+            </div>
             
         </section>
 
         <section id="contacto">
             <h2>Contactanos</h2>
             <p>Déjanos tus datos y te responderemos a la brevedad.</p>
+            <form id="formulario-contacto">
+                <div class="grid">
+                    <label>
+                        Nombre completo
+                        <input type="text" name="user_name" placeholder="Ej. Juan Pérez" required>
+                    </label>
+
+                    <label>
+                        Celular
+                        <input type="tel" name="user_cel" placeholder="55-30-68-XX-XX" required>
+                    </label>
+
+                </div>
+
+                <div>
+                    <label for="modelo">Selecciona tu modelo</label>
+                    <select id="modelo" name="modelo">
+                    <option value="">-- Por favor, elige una opción --</option>
+                    <option value="360">Xbox 360</option>
+                    <option value="series-s">Xbox Series S</option>
+                    <option value="series-x">Xbox Series X</option>
+                    </select>
+                    
+                </div>   
+                <div>
+                    <p>¿Que servicio desea?</p>
+                    <input type="radio" name="opcion" value="reparación">
+                    <label for="reparación">Reparación</label>
+
+                    <input type="radio" name="opcion" value="mantenimiento">
+                    <label for="reparación">Mantenimiento</label>
+
+                </div>
+
+                <label>
+                    Mensaje
+                    <textarea name="message" placeholder="¿En qué te podemos ayudar?" rows="4" required></textarea>
+                </label>
+
+                <button type="submit" id="btn-enviar">Enviar Mensaje</button>
+
+            </form>
         </section>
 
 
